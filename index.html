@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Weather App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div id="weather-bg"></div>
+<div id="rain-container"></div>
+<div id="fog"></div>
+<div id="flash"></div>
+
+<div class="container">
+    <h1>Weather App</h1>
+
+    <input type="text" id="city" placeholder="Enter city">
+
+    <button onclick="getWeather()">Search</button>
+    <button onclick="getLocationWeather()">📍 Location</button>
+
+    <div id="weather"></div>
+</div>
+
+<audio id="thunder"
+src="https://cdn.pixabay.com/download/audio/2022/03/15/audio_8b6f1c6c2b.mp3">
+</audio>
+
+<script src="script.js"></script>
+</body>
+</html>
